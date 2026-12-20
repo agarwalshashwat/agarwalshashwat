@@ -97,7 +97,6 @@ function staggerSection(sectionId, itemSelector, delay) {
   obs.observe(section);
 }
 staggerSection('#experience', '.exp-item', 80);
-staggerSection('#beyond',     '.venture-item', 80);
 
 // ─── 6. NAV HIDE ON SCROLL-DOWN ────────────────────────────────────────────
 (function () {
@@ -167,8 +166,7 @@ staggerSection('#beyond',     '.venture-item', 80);
     { el: document.querySelector('#about'),        num: '01'    },
     { el: document.querySelector('#skills'),       num: '02'    },
     { el: document.querySelector('#experience'),   num: '03'    },
-    { el: document.querySelector('#beyond'),       num: '04'    },
-    { el: document.querySelector('#contact'),      num: '05'    },
+    { el: document.querySelector('#contact'),      num: '04'    },
   ].filter(s => s.el);
 
   const sectionObs = new IntersectionObserver(entries => {
